@@ -1,10 +1,6 @@
 class Solution:
     def buildArray(self, nums: list[int]) -> list[int]:
-        n = len(nums)
-        ans = [0] * n
-        
-        for i in range(n):
+        ans=[0]*len(nums)
+        for i in range(len(nums)):
             ans[i] = nums[nums[i]]
-            
         return ans
-        
